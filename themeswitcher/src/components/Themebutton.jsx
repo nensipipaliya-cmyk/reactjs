@@ -1,6 +1,6 @@
 import React from "react";
-import { ThemeContext } from "../context/theme";
-import  useTheme from "../context/theme";
+import { ThemeContext } from "../context/Theme";
+import  useTheme from "../context/Theme";
 
 function Themebutton() {
   
