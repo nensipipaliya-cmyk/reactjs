@@ -3,7 +3,7 @@ import './App.css'
 import './index.css'
 import Card from './components/card'
 import Themebutton from "./components/themebutton";
-import { ThemeProvider } from './context/theme'
+import { ThemeProvider } from './context/Theme.jsx'
 
 function App() {
   const [themeMode,setThemeMode] = useState("light")
