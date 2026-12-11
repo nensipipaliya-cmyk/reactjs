@@ -1,7 +1,7 @@
 import React from 'react'
 import { Outlet } from 'react-router-dom'
 import Header from './componets/Header/Header.jsx'
-import Footer from './componets/footer/footer.jsx'
+import Footer from './componets/footer/Footer.jsx'
 
 function layout() {
   return (
