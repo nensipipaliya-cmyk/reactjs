@@ -1,8 +1,8 @@
 import { useEffect ,useState} from 'react'
 import './App.css'
 import './index.css'
-import Card from './components/card'
-import Themebutton from "./components/themebutton";
+import Card from './components/card.jsx'
+import Themebutton from "./components/themebutton.jsx";
 import { ThemeProvider } from './context/Theme.js'
 
 function App() {
